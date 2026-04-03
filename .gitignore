@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+
+# Voice model (~50MB, download as described in README)
+vosk-model-small-es-0.42/
+*.zip
+
+# Claude Code
+.claude/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
