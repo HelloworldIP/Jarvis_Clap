@@ -8,9 +8,9 @@
 
     <key>ProgramArguments</key>
     <array>
-        <string>/path/to/jarvis/venv/bin/python3</string>
+        <string>/Users/bennypayano/jarvis/venv/bin/python3</string>
         <string>-u</string>
-        <string>/path/to/jarvis/index.py</string>
+        <string>/Users/bennypayano/jarvis/index.py</string>
     </array>
 
     <!-- Unbuffered output → logs are written in real time -->
